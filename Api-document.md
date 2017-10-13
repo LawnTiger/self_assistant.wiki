@@ -2,7 +2,7 @@
 
 > url: http://***/api
 
-### 订阅快递单
+### 注册
 #### 请求
 > url/register
 #### HTTP请求方式
