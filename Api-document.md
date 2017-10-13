@@ -1,10 +1,10 @@
 #api page
 
-> url: http://***/api
+> url: http://***/api/
 
 ### 注册
 #### 请求
-> url/register
+> {url}register
 #### HTTP请求方式
 > POST
 #### 请求参数
