@@ -35,14 +35,7 @@
 ```
 {
     "status": "0",
-    "msg": {
-        "email": [
-            "The email field is required."
-        ],
-        "password": [
-            "The password field is required."
-        ]
-    }
+    "msg": "The name field is required."
 }
 ```
 
@@ -78,15 +71,6 @@
 
 失败
 ```
-{
-    "status": "0",
-    "msg": {
-        "password": [
-            "The password field is required."
-        ]
-    }
-}
-or
 {
     "status": 0,
     "msg": "email or password error"
