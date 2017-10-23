@@ -68,11 +68,45 @@
     }
 }
 ```
-
 失败
 ```
 {
     "status": 0,
     "msg": "email or password error"
+}
+```
+
+### 好友列表
+#### 请求
+> {url}friends
+#### HTTP请求方式
+> GET
+#### 请求参数
+
+|参数|必选|说明|
+|:----- |:--------|----- |
+|api_token |true |登录时获取|
+
+#### 返回
+成功
+```
+{
+    "status": 1,
+    "data": [
+        {
+            "id": 48,
+            "friend_id": 2,
+            "email": "2@qq.com",
+            "name": "n2",
+            "chat_key": "d20ca651e39aa4962bcab15924442f5c"
+        },
+        {
+            "id": 28,
+            "friend_id": 3,
+            "email": "3@qq.com",
+            "name": "n3",
+            "chat_key": "7578f34beda94b21cecc02c8120224bc"
+        }
+    ]
 }
 ```
