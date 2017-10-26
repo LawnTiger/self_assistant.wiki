@@ -76,13 +76,10 @@
 {
     "status": 1,
     "data": {
-        "id": 1,
-        "name": "n1",
-        "email": "1@qq.com",
-        "inner_password": null,
-        "api_token": "e4Yq8zorVYyeP94xZsjUSEDc9QmviEt8I74c5s3X4hc9vDI21snnlbem56TP",
-        "created_at": "2017-07-31 18:12:46",
-        "updated_at": "2017-07-31 18:12:46"
+        "id": 4,
+        "name": "n4",
+        "email": "4@qq.com",
+        "api_token": "f9992ea5d1125dc9b031c1fd6255e79f"
     }
 }
 ```
