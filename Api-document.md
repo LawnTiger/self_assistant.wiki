@@ -115,15 +115,13 @@
             "id": 48,
             "friend_id": 2,
             "email": "2@qq.com",
-            "name": "n2",
-            "chat_key": "d20ca651e39aa4962bcab15924442f5c"
+            "name": "n2"
         },
         {
             "id": 28,
             "friend_id": 3,
             "email": "3@qq.com",
-            "name": "n3",
-            "chat_key": "7578f34beda94b21cecc02c8120224bc"
+            "name": "n3"
         }
     ]
 }
@@ -136,10 +134,10 @@
 > GET
 #### 请求参数
 
-|参数|必选|说明|
-|:----- |:--------|----- |
-|api_token |true |登录时获取|
-|status |true |值为 1|
+|参数|必选|说明|值|
+|:----- |:--------|----- |----- |
+|api_token |true |登录时获取| |
+|status |true | |waiting|
 
 #### 返回
 成功
@@ -148,9 +146,10 @@
     "status": 1,
     "data": [
         {
-            "name": "tjd",
+            "id": 51,
+            "friend_id": 9,
             "email": "tjd@qq.com",
-            "adder_id": 9
+            "name": "tjd"
         }
     ]
 }
