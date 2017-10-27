@@ -109,8 +109,8 @@
     "status": 1,
     "data": [
         {
-            "id": 48,
-            "friend_id": 2,
+            "id": 48, // 列表id
+            "friend_id": 2, // 好友id
             "email": "2@qq.com",
             "name": "n2"
         },
