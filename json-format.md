@@ -1,10 +1,31 @@
-### 发消息
+## 发送
+### 1.发消息
 ```
 {
   "code": "msg",
   "data": {
     "chatType": "p2p", // p2p: 私聊, group: 群聊
-    "to": 2, // 接收者的id
+    "userId": 2, // 接收的好友或群id
+    "content": {
+      "contentType": "txt", // txt: 文本, audio: 音频, video: 视频
+      "body": "hello"
+    }
+  }
+}
+```
+### 2.发请求
+#### 2.1请求加好友
+#### 2.2同意或拒绝好友
+
+## 接收
+### 接收消息
+```
+{
+  "code": "msg",
+  "data": {
+    "groupId": 1, // 为0则为私聊
+    "userId": 2, // 发送者id
+    "userName": "我是谁", // 发送者名 
     "content": {
       "contentType": "txt", // txt: 文本, audio: 音频, video: 视频
       "body": "hello"
