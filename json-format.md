@@ -33,9 +33,11 @@
 {
   "code": "msg",
   "data": {
+    "chatType": "group", // p2p: 私聊, group: 群聊
     "groupId": 1, // 为0则为私聊
     "userId": 2, // 发送者id
     "userName": "我是谁", // 发送者名 
+    "groupName": "我是群名", // 发送的群名 
     "content": {
       "contentType": "txt", // txt: 文本, audio: 音频, video: 视频
       "body": "hello"
