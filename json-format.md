@@ -25,7 +25,28 @@
 ```
 ### 2.发请求
 #### 2.1请求加好友
+```
+{
+  "code": "notice",
+  "data": {
+    "type": "addFriend",
+    "id": 2, // 请求的人的id
+    "content": "我可以加你好友吗"
+  }
+}
+```
 #### 2.2同意或拒绝好友
+```
+{
+  "code": "notice",
+  "data": {
+    "type": "acceptFriend",
+    "isAccept": 0, // 1同意，0拒绝
+    "id": 2, // 请求的好友id
+    "content": "拒绝"
+  }
+}
+```
 
 ## 接收
 ### 聊天消息
@@ -45,4 +66,30 @@
   }
 }
 ```
+### 好友请求
+```
+{
+  "code": "notice",
+  "data": {
+    "type": "addFriend",
+    "id": 2, // 加你的人的id
+    "name": 2, // 加你的人的用户名
+    "content": "我可以加你好友吗"
+  }
+}
+```
+### 同意或拒绝好友请求
+```
+{
+  "code": "notice",
+  "data": {
+    "type": "acceptFriend",
+    "isAccept": 0, // 1同意，0拒绝
+    "id": 2, // 拒绝你的人的id
+    "name": 2, // 拒绝你的人的用户名
+    "content": "你这个小贱人"
+  }
+}
+```
+
 ### 其它消息
