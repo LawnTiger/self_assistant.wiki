@@ -42,7 +42,7 @@
 {
   "code": "notice",
   "data": {
-    "type": "acceptFriend",
+    "type": "responseFriend",
     "isAccept": 0, // 1同意，0拒绝
     "id": 2, // 请求的好友id
     "content": "拒绝",
