@@ -88,7 +88,7 @@
 {
   "code": "notice",
   "data": {
-    "type": "acceptFriend",
+    "type": "responseFriend",
     "isAccept": 0, // 1同意，0拒绝
     "id": 2, // 拒绝你的人的id
     "name": 2, // 拒绝你的人的用户名
