@@ -25,6 +25,8 @@
 
 [查看群成员](#查看群成员)
 
+[七牛token](#七牛token)
+
 ***
 ### 注册
 #### 请求
@@ -352,5 +354,26 @@
             }
         }
     ]
+}
+```
+
+### 七牛token
+#### 请求
+> {url}data/qiniu/token
+#### HTTP请求方式
+> GET
+#### 请求参数
+|参数|必选|说明|
+|:----- |:--------|----- |
+|api_token |true |登录时获取|
+
+#### 返回
+成功
+```
+{
+    "status": 1,
+    "data": {
+        "token": ":y576EQ72kzWAITu8qBO-TlhAfkU=:eyJzY29wZSI6bnVsbCwiZGVhZGxpbmUiOjE1MTA4MjY1OTJ9"
+    }
 }
 ```
