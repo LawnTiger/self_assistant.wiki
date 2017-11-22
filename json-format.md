@@ -14,8 +14,7 @@
 {
   "code": "response",
   "data": [
-    "{\"code\":\"msg\",\"data\":{\"chatType\":\"p2p\",\"id\":\"1\",\"time\":1510814537,\"content\":{\"contentType\":\"txt\",\"body\":\"1111\"}}}",
-    "{\"code\":\"msg\",\"data\":{\"chatType\":\"p2p\",\"id\":\"1\",\"time\":1510814539,\"content\":{\"contentType\":\"txt\",\"body\":\"2222\"}}}"
+    "{\"code\":\"msg\",\"data\":{\"chatType\":\"p2p\",\"groupId\":null,\"userId\":1,\"userName\":\"tiger\",\"groupName\":null,\"time\":1511338719989,\"content\":{\"contentType\":\"txt\",\"body\":\"\\uff1f\"}}}"
   ]
 }
 ```
