@@ -27,6 +27,8 @@
 
 [七牛token](#七牛token)
 
+[发朋友圈](#发朋友圈)
+
 ***
 ### 注册
 #### 请求
@@ -374,6 +376,36 @@
     "status": 1,
     "data": {
         "token": ":y576EQ72kzWAITu8qBO-TlhAfkU=:eyJzY29wZSI6bnVsbCwiZGVhZGxpbmUiOjE1MTA4MjY1OTJ9"
+    }
+}
+```
+
+### 发朋友圈
+#### 请求
+> {url}moments
+#### HTTP请求方式
+> POST
+#### 请求参数
+|参数|必选|说明|
+|:----- |:--------|----- |
+|api_token |true |登录时获取|
+|contents |true |内容|
+|pictures |false |图片，数组形式|
+
+#### 返回
+成功
+```
+{
+    "status": 1,
+    "data": {
+        "user_id": 1,
+        "content": "test",
+        "pictures": [
+            "1",
+            "2"
+        ],
+        "created_at": "2017-11-25 17:56:07",
+        "id": 1
     }
 }
 ```
