@@ -401,8 +401,8 @@
         "user_id": 1,
         "content": "test",
         "pictures": [
-            "url1",
-            "url2"
+            "http://oduhh49qe.bkt.clouddn.com/favicon.ico",
+            "http://oduhh49qe.bkt.clouddn.com/favicon1.ico"
         ],
         "created_at": "2017-11-25 17:56:07",
         "id": 1
