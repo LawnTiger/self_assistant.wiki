@@ -29,6 +29,8 @@
 
 [发朋友圈](#发朋友圈)
 
+[朋友圈列表](#朋友圈列表)
+
 ***
 ### 注册
 #### 请求
@@ -406,6 +408,57 @@
         ],
         "created_at": "2017-11-25 17:56:07",
         "id": 1
+    }
+}
+```
+
+### 朋友圈列表
+#### 请求
+> {url}moments
+#### HTTP请求方式
+> GET
+#### 请求参数
+|参数|必选|说明|
+|:----- |:--------|----- |
+|api_token |true |登录时获取|
+|type |true | mine-看自己的，friends-看朋友的 |
+
+#### 返回
+成功
+```
+{
+    "status": 1,
+    "data": {
+        "current_page": 1,
+        "data": [
+            {
+                "id": 1,
+                "user_id": 1,
+                "pictures": [
+                    "http://oduhh49qe.bkt.clouddn.com/favicon.ico",
+                    "http://oduhh49qe.bkt.clouddn.com/favicon.ico"
+                ],
+                "content": "test",
+                "created_at": "2017-11-27 11:27:48"
+            },
+            {
+                "id": 2,
+                "user_id": 1,
+                "pictures": [
+                    ""
+                ],
+                "content": "testtesttesttesttesttesttesttesttesttsttesttest",
+                "created_at": "2017-11-27 11:42:41"
+            }
+        ],
+        "from": 1,
+        "last_page": 2,
+        "next_page_url": "http://192.168.10.10:8282/api/moments?page=2",
+        "path": "http://192.168.10.10:8282/api/moments",
+        "per_page": 2,
+        "prev_page_url": null,
+        "to": 2,
+        "total": 4
     }
 }
 ```
