@@ -390,7 +390,7 @@
 |:----- |:--------|----- |
 |api_token |true |登录时获取|
 |contents |true |内容|
-|pictures |false |图片，数组形式|
+|pictures |false |图片地址，数组形式|
 
 #### 返回
 成功
